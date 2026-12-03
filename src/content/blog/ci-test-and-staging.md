@@ -4,7 +4,7 @@ description: PR마다 테스트를 자동으로 돌리고, 사용자에게 내�
 pubDate: 2026-12-03T09:00:00+09:00
 category: AI/에이전트
 tags: [CI, GitHub Actions, pytest, staging, 브랜치 보호]
-draft: true
+draft: false
 heroImage: /images/posts/ci-staging-hero.jpg
 ---
 
